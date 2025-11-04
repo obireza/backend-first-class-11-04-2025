@@ -1,0 +1,3 @@
+show databases
+create database 
+mysql -u root -p (user=u and password=p)
